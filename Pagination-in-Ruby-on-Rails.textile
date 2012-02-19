@@ -30,7 +30,7 @@ class Movie < ActiveRecord::Base
 
 	# IndexTank Retrival
 	def self.search(search,start)
-		index.search(search, :fetch => 'text,docid')
+		index.search(search, :fetch => 'text,docid', :start => start)
 	end
 end
 </pre>
